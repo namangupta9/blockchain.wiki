@@ -1,2 +1,2 @@
 
-![Idk](https://pasteboard.co/GZukSQhN.png)
+![Idk](https://cdn.pbrd.co/images/GZukSQhN.png)
