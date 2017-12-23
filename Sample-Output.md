@@ -1,4 +1,4 @@
-[[https://pasteboard.co/GZuklXS.png]]
+![](https://pasteboard.co/GZukSQhN.png)
 
 ![Transaction Pool (Max-Heap)](https://pasteboard.co/GZukxhR.png)
 
