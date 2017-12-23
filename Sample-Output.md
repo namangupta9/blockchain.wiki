@@ -1,4 +1,4 @@
-![Initial Blockchain (Genesis Block)](https://pasteboard.co/GZuklXS.png)
+[[https://pasteboard.co/GZuklXS.png]]
 
 ![Transaction Pool (Max-Heap)](https://pasteboard.co/GZukxhR.png)
 
